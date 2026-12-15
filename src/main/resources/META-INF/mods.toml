@@ -30,7 +30,7 @@ updateJSONURL="https://raw.githubusercontent.com/CoderForkle54/Faery-and-the-Fae
 # A file name (in the root of the mod JAR) containing a logo for display
 logoFile="faerie_realm_logo.png" #optional
 # A text field displayed in the mod UI
-#credits="" #optional
+credits="Thank you to the Forge MDK and my AI Helper" #optional
 # A text field displayed in the mod UI
 authors="${mod_authors}" #optional
 # Display Test controls the display for your mod in the server connection screen
