@@ -1,0 +1,107 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"Undead_Warrior_Walk": {
+			"animation_length": 1,
+			"loop": true,
+			"bones": {
+				"Arm A": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 17.5]
+						},
+						"0.25": {
+							"vector": [-30, 0, 17.5]
+						},
+						"0.5": {
+							"vector": [0, 0, 17.5]
+						},
+						"0.75": {
+							"vector": [30, 0, 17.5]
+						},
+						"1.0": {
+							"vector": [0, 0, 17.5]
+						}
+					}
+				},
+				"Arm B": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 12.5]
+						},
+						"0.25": {
+							"vector": [30, 0, 12.5]
+						},
+						"0.5": {
+							"vector": [0, 0, 12.5]
+						},
+						"0.75": {
+							"vector": [-30, 0, 12.5]
+						},
+						"1.0": {
+							"vector": [0, 0, 12.5]
+						}
+					}
+				},
+				"Leg A": {
+					"rotation": {
+						"0.0": {
+							"vector": [35, 0, 0]
+						},
+						"0.5": {
+							"vector": [-35, 0, 0]
+						},
+						"1.0": {
+							"vector": [35, 0, 0]
+						}
+					}
+				},
+				"Leg B": {
+					"rotation": {
+						"0.0": {
+							"vector": [-35, 0, 0]
+						},
+						"0.5": {
+							"vector": [35, 0, 0]
+						},
+						"1.0": {
+							"vector": [-35, 0, 0]
+						}
+					}
+				}
+			}
+		},
+		"Undead_Warrior_Idle": {
+			"animation_length": 4,
+			"loop": true,
+			"bones": {
+				"Arm A": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 17.5]
+						},
+						"2.0": {
+							"vector": [0, 0, 19]
+						},
+						"4.0": {
+							"vector": [0, 0, 17.5]
+						}
+					}
+				},
+				"Arm B": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 12.5]
+						},
+						"2.0": {
+							"vector": [0, 0, 14]
+						},
+						"4.0": {
+							"vector": [0, 0, 12.5]
+						}
+					}
+				}
+			}
+		}
+	}
+}
