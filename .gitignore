@@ -1,27 +1,45 @@
 # eclipse
-bin
+bin/
 *.launch
-.settings
-.metadata
+.settings/
+.metadata/
 .classpath
 .project
 
 # idea
-out
+out/
 *.ipr
 *.iws
 *.iml
-.idea
+.idea/
+
+# vscode
+.vscode/
 
 # gradle
-build
-bin
-.gradle
-.vscode
+.gradle/
+build/
+gradle-appenderating.properties
 
-# other
-eclipse
-run
-
-# Files from Forge MDK
+# forge MDK
+run/
 forge*changelog.txt
+
+# java
+hs_err_pid_*
+replay_pid_*
+
+# logs / crash reports that escape run/
+*.log
+crash-reports/
+
+# secrets & publishing tokens
+*.jks
+*.keystore
+secrets.properties
+*.env
+
+# os junk
+Thumbs.db
+Desktop.ini
+.DS_Store
