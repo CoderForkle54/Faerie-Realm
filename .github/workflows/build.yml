@@ -21,7 +21,10 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: wrapper
-
+          
+      - name: Make Gradle wrapper executable
+        run: chmod +x ./gradlew
+        
       - name: Build with Gradle
         run: ./gradlew buildAndCollect --no-daemon --stacktrace --console=plain
 
