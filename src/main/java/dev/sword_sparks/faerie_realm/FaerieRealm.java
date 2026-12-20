@@ -62,8 +62,8 @@ public class FaerieRealm {
     // "faerie_realm:faery_dust"
     public static final RegistryObject<Item> FAERY_DUST = ITEMS.register("faery_dust",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> EVERGREEN_TONIC = ITEMS.register("evergreen_tonic",        
-        () -> new EvergreenTonicItem(new Item.Properties())); // 10 seconds, amplifier 0 (Lv I)
+       public static final RegistryObject<Item> EVERGREEN_TONIC = ITEMS.register("evergreen_tonic",
+            () -> new EvergreenTonicItem(new Item.Properties(), 200, 0)); // 10 seconds, amplifier 0 (Lv I)
 
     // "faerie_realm:faerie_realm_blocks" - placed after the combat tab, icons and entries from our own content
     public static final RegistryObject<CreativeModeTab> FAERIE_REALM_ITEMS = CREATIVE_MODE_TABS.register("faerie_realm_items",
