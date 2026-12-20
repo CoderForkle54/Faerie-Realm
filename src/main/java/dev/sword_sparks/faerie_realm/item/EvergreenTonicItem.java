@@ -11,7 +11,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.level.Level;
-import dev.sword_sparks.faerie_realm.registry.ModEffects;
+import dev.sword_sparks.faerie_realm.registry.FaerieRealmModEffects;
 
 import javax.annotation.Nullable;
 import java.util.List;
@@ -33,7 +33,7 @@ public class EvergreenTonicItem extends Item {
 
         if (!level.isClientSide) {
             player.addEffect(new MobEffectInstance(
-                    ModEffects.EVERGREEN_HEAL.get(), this.durationTicks, this.amplifier));
+                    FaerieRealmModEffects.EVERGREEN_HEAL.get(), this.durationTicks, this.amplifier));
             player.getCooldowns().addCooldown(this, 40);
 
             if (!player.getAbilities().instabuild) {

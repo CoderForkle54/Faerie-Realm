@@ -4,6 +4,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectCategory;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
 
@@ -16,8 +17,6 @@ public class EvergreenHealEffect extends MobEffect {
 
     @Override
     public void applyEffectTick(LivingEntity entity, int amplifier) {
-        super.applyEffectTick(entity, amplifier);
-
         if (entity.getHealth() < entity.getMaxHealth()) {
             float healAmount = 0.5F * (amplifier + 1);
 
@@ -41,14 +40,12 @@ public class EvergreenHealEffect extends MobEffect {
                 || state.is(Blocks.MOSS_CARPET)
                 || state.is(Blocks.PODZOL)
                 || state.is(Blocks.DIRT);
-                //|| state.is(dev.sword_sparks.faerierealm.registry.ModBlocks.SACRED_SOIL.get());
-        // remove the SACRED_SOIL line if that block doesn't exist yet
     }
 
-    // Lv I heals every 30 ticks, each level halves the interval
+    // Lv I heals every 30 ticks, each level halves the interval (clamped at 1 tick)
     @Override
     public boolean isDurationEffectTick(int duration, int amplifier) {
-        int interval = 30 >> amplifier;
-        return interval > 0 ? duration % interval == 0 : true;
+        int interval = Math.max(1, 30 >> amplifier);
+        return duration % interval == 0;
     }
 }

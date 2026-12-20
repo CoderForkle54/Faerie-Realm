@@ -4,6 +4,8 @@ import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
 
+import dev.sword_sparks.faerie_realm.registry.FaerieRealmModEffects;
+
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.BlockItem;
@@ -12,6 +14,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
+
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.server.ServerStartingEvent;
@@ -66,21 +69,24 @@ public class FaerieRealm {
                     .icon(() -> FAERY_DUST.get().getDefaultInstance())
                     .displayItems((parameters, output) -> output.accept(FAERY_DUST.get()))
                     .build());
+
     public static final RegistryObject<CreativeModeTab> FAERIE_REALM_BLOCKS = CREATIVE_MODE_TABS.register("faerie_realm_blocks",
             () -> CreativeModeTab.builder()
-            .title(Component.translatable("itemGroup.faerie_realm.faerie_realm_blocks"))
-		    .icon(() -> SACRED_STONE_ITEM.get().getDefaultInstance())
-		    .displayItems((parameters, output) -> {
-		        output.accept(SACRED_STONE_ITEM.get());
-                output.accept(SACRED_COBBLESTONE_ITEM.get());
-		    })
-           .build()); 
+                    .title(Component.translatable("itemGroup.faerie_realm.faerie_realm_blocks"))
+                    .icon(() -> SACRED_STONE_ITEM.get().getDefaultInstance())
+                    .displayItems((parameters, output) -> {
+                        output.accept(SACRED_STONE_ITEM.get());
+                        output.accept(SACRED_COBBLESTONE_ITEM.get());
+                    })
+                    .build());
+
     public FaerieRealm(FMLJavaModLoadingContext context) {
         IEventBus modEventBus = context.getModEventBus();
 
         BLOCKS.register(modEventBus);
         ITEMS.register(modEventBus);
         CREATIVE_MODE_TABS.register(modEventBus);
+        FaerieRealmModEffects.EFFECTS.register(modEventBus);   // effects register lives in FaerieRealmModEffects
         MinecraftForge.EVENT_BUS.register(this);
     }
 
