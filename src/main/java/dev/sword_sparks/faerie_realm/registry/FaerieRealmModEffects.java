@@ -10,7 +10,7 @@ import net.minecraftforge.registries.RegistryObject;
 public class FaerieRealmModEffects {
 
     public static final DeferredRegister<MobEffect> EFFECTS =
-            DeferredRegister.create(ForgeRegistries.MOB_EFFECTS, FaerieRealm.MOD_ID);
+            DeferredRegister.create(ForgeRegistries.MOB_EFFECTS, FaerieRealm.MODID);
 
     public static final RegistryObject<MobEffect> EVERGREEN_HEAL =
             EFFECTS.register("evergreen_heal", EvergreenHealEffect::new);

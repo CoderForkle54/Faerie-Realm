@@ -5,6 +5,7 @@ import org.slf4j.Logger;
 import com.mojang.logging.LogUtils;
 
 import dev.sword_sparks.faerie_realm.registry.FaerieRealmModEffects;
+import dev.sword_sparks.faerie_realm.item.EvergreenTonicItem;
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -61,13 +62,18 @@ public class FaerieRealm {
     // "faerie_realm:faery_dust"
     public static final RegistryObject<Item> FAERY_DUST = ITEMS.register("faery_dust",
             () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> EVERGREEN_TONIC = ITEMS.register("evergreen_tonic",        
+        () -> new EvergreenTonicItem(new Item.Properties())); // 10 seconds, amplifier 0 (Lv I)
 
     // "faerie_realm:faerie_realm_blocks" - placed after the combat tab, icons and entries from our own content
     public static final RegistryObject<CreativeModeTab> FAERIE_REALM_ITEMS = CREATIVE_MODE_TABS.register("faerie_realm_items",
             () -> CreativeModeTab.builder()
                     .title(Component.translatable("itemGroup.faerie_realm.faerie_realm_items"))
                     .icon(() -> FAERY_DUST.get().getDefaultInstance())
-                    .displayItems((parameters, output) -> output.accept(FAERY_DUST.get()))
+                    .displayItems((parameters, output) -> {
+                        output.accept(FAERY_DUST.get());
+                        output.accept(EVERGREEN_TONIC.get());
+                    })
                     .build());
 
     public static final RegistryObject<CreativeModeTab> FAERIE_REALM_BLOCKS = CREATIVE_MODE_TABS.register("faerie_realm_blocks",
