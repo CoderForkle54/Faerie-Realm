@@ -3,9 +3,7 @@ plugins {
     id 'idea'
     id 'maven-publish'
     id 'net.minecraftforge.gradle' version '[6.0,6.2)'
-    id 'dev.sword_sparks.amalthea' version '0.0.2'   // base: conventions, metadata, toolchain, workspace aliases
 }
-
 version = mod_version
 group = mod_group_id
 
@@ -83,17 +81,6 @@ repositories {
 dependencies {
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
     implementation fg.deobf("software.bernie.geckolib:geckolib-forge-${minecraft_version}:${geckolib_version}")
-}
-
-// ---------- Amalthea ----------
-amalthea {
-    // Metadata file: same XML schema the Hekate plugin used.
-    // Module name must equal the Gradle project name (root project 'Faerie-Realm' or whatever
-    // your settings.gradle rootProject.name says).
-    metadata = project.uri('mod-metadata.xml')
-    minecraftVersions = [minecraft_version]
-    // loader is set by the loader adapter; for Forge use the forge plugin once it exists:
-    // (apply 'dev.sword_sparks.amalthea.forge' instead of the base plugin if that adapter is ready)
 }
 
 tasks.named('processResources', ProcessResources).configure {

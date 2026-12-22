@@ -15,7 +15,6 @@ public class EvergreenHealEffect extends MobEffect {
         super(MobEffectCategory.NEUTRAL, 0x3FE04F);
     }
 
-    @Override
     public void applyEffectTick(LivingEntity entity, int amplifier) {
         if (entity.getHealth() < entity.getMaxHealth()) {
             float healAmount = 0.5F * (amplifier + 1);
@@ -43,7 +42,6 @@ public class EvergreenHealEffect extends MobEffect {
     }
 
     // Lv I heals every 30 ticks, each level halves the interval (clamped at 1 tick)
-    @Override
     public boolean isDurationEffectTick(int duration, int amplifier) {
         int interval = Math.max(1, 30 >> amplifier);
         return duration % interval == 0;

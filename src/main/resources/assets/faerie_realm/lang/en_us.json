@@ -3,5 +3,7 @@
   "block.faerie_realm.sacred_stone": "Sacred Stone",
   "block.faerie_realm.sacred_cobblestone": "Sacred Cobblestone",
   "itemGroup.faerie_realm.faerie_realm_items": "Faerie Realm Items",
-  "itemGroup.faerie_realm.faerie_realm_blocks": "Faerie Realm Blocks"
+  "itemGroup.faerie_realm.faerie_realm_blocks": "Faerie Realm Blocks",
+  "item.faerie_realm.evergreen_tonic": "Evergreen Tonic",
+  "effect.faerie_realm.evergreen_heal": "Evergreen Heal"
 }
