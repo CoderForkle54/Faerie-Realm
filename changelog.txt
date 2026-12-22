@@ -1,6 +1,10 @@
 1.20.1 Changelog
 47.4
 ====
+ - 47.4.32 Prevent FakePlayers from being able to mount entities causing them to not be saved when the server reloads. Closes #10937
+ - 47.4.31 Update Actions workflow to have a max queue [skip ci]
+ - 47.4.30 Add note about loading errors to crash report
+ - 47.4.29 Update MDK to use FG7 (#10923)
  - 47.4.28 Fix legacy object holders not being fired in the registry specific codepath
            Better optimize the scanning for object holders by unrolling streams.
  - 47.4.27 Store object holder handlers per registry name (#10899)
