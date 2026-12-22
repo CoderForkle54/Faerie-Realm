@@ -90,15 +90,12 @@ dependencies {
     // Minecraft/Forge itself
     implementation minecraft.dependency("net.minecraftforge:forge:$minecraft_version-$forge_version")
 
-    // GeckoLib 4 for 1.20.1 (SRG-named). 'mixins = true' remaps GeckoLib's mixin refmaps
-    // to your dev mappings, replacing the old mixin.env.* run properties.
-    implementation renamer.dependency("software.bernie.geckolib:geckolib-forge-$minecraft_version:$geckolib_version") {
-        mixins = true
-        accessTransformers = true
-    }
+    // GeckoLib 4 for 1.20.1 (SRG-named). When ForgeGradle is applied, renamer.dependency()
+    // already defaults mixins/refmap remapping, access transformers, reverse and naiveSrg
+    // to true — no extra closure is needed (and setting them explicitly fails on renamer 1.1.8).
+    implementation renamer.dependency("software.bernie.geckolib:geckolib-forge-$minecraft_version:$geckolib_version")
 
     // Other 3rd-party mods, deobfuscated from SRG to your mappings (replaces fg.deobf).
-    // Add 'mixins = true' inside the block for any dependency that ships a mixin config.
     // implementation renamer.dependency('curse.maven:project-123456:789012')
     // implementation renamer.dependency('maven.modrinth:projectid:versionid')
 }
