@@ -12,7 +12,7 @@ public class EvergreenHealEffect extends MobEffect {
 
     public EvergreenHealEffect() {
         // NEUTRAL category, evergreen-tinted swirl particles (ARGB)
-        super(MobEffectCategory.NEUTRAL, 0x3FE04F);
+        super(MobEffectCategory.BENEFICIAL, 0x3FE04F);
     }
 
     public void applyEffectTick(LivingEntity entity, int amplifier) {
