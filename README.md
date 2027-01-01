@@ -23,6 +23,7 @@ _**Placeholder WIP**_
 - **Undead Celtic Warriors** — hostile sidhe guardians
 - **Sacred Stone & Sacred Cobblestone** — realm-specific building blocks
 - **Ancient Soil** — native ground of the Faerie Realm
+- Note: Most of these Features Aren't in or finished for the mod
 
 ## Supported Versions
 
@@ -36,7 +37,8 @@ _**Placeholder WIP**_
 
 - Patreon: https://patreon.com/Sword_Sparks
 - Found a bug? Open a GitHub issue.
+- Want to code with the source? Please Use Java 25 on Gradle 9.8.2
 
 ## License
 
-MIT
+MIT for the Code
