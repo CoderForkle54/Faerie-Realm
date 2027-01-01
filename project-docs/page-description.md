@@ -47,8 +47,7 @@ _(Note: This mod is currently in beta. Features are subject to change.)_
 
 ### **Compatibility**
 
-*   Oculus: Supported
-*   Iris: Supported
+Shaders Should be supported. Please comment if there is an issue
 
 ### **Getting Started**
 
