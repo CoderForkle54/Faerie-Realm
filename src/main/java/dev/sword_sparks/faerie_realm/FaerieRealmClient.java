@@ -14,7 +14,7 @@ import net.neoforged.neoforge.client.gui.IConfigScreenFactory;
 public class Faerie_RealmClient {
     //public Faerie_RealmClient(ModContainer container) {
       //  container.registerExtensionPoint(IConfigScreenFactory.class, ConfigurationScreen::new);
-    /}
+    //}
 
     @SubscribeEvent
     static void onClientSetup(FMLClientSetupEvent event) {
