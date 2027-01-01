@@ -11,8 +11,8 @@ import net.neoforged.neoforge.client.gui.IConfigScreenFactory;
 
 @Mod(value = Faerie_Realm.MOD_ID, dist = Dist.CLIENT)
 @EventBusSubscriber(modid = Faerie_Realm.MOD_ID, value = Dist.CLIENT)
-public class Faerie_RealmClient {
-    //public Faerie_RealmClient(ModContainer container) {
+public class FaerieRealmClient {
+    //public FaerieRealmClient(ModContainer container) {
       //  container.registerExtensionPoint(IConfigScreenFactory.class, ConfigurationScreen::new);
     //}
 
