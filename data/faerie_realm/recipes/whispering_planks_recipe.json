@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "planks",
+  "category": "building",
+  "ingredients": [
+    {
+      "tag": "faerie_realm:whispering_logs"
+    }
+  ],
+  "result": {
+    "item": "faerie_realm:whispering_planks",
+    "count": 4
+  }
+}

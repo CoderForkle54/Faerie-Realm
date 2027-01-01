@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "faerie_realm:faerie_dust"
+    },
+    "title": {
+      "translate": "advancements.yew_can_do_it.title"
+    },
+    "description": {
+      "translate": "advancements.yew_can_do_it.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "yew_can_do_it_0": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:lingering_potion"
+        }
+      }
+    }
+  },
+  "parent": "faerie_realm:the_otherside_of_life"
+}

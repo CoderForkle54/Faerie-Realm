@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "tag": "faerie_realm:emeraldtide_stone"
+    },
+    {
+      "tag": "faerie_realm:emeraldtide_stone"
+    },
+    {
+      "tag": "faerie_realm:emeraldtide_stone"
+    },
+    {
+      "item": "faerie_realm:emeraldtide_stone"
+    },
+    {
+      "item": "faerie_realm:emeraldtide_stone"
+    },
+    {
+      "item": "faerie_realm:emeraldtide_stone"
+    },
+    {
+      "tag": "faerie_realm:emeraldtide_stone"
+    },
+    {
+      "tag": "faerie_realm:emeraldtide_stone"
+    },
+    {
+      "tag": "faerie_realm:emeraldtide_stone"
+    }
+  ],
+  "result": {
+    "item": "faerie_realm:emeraldtide_stone_wall",
+    "count": 6
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "faerie_realm:whispering_wood",
+    "faerie_realm:whispering_fence",
+    "faerie_realm:whispering_button",
+    "faerie_realm:stripped_whispering_log",
+    "faerie_realm:whispering_pressure_plate",
+    "faerie_realm:whispering_wall_hanging_sign",
+    "faerie_realm:whispering_stairs",
+    "faerie_realm:whispering_hanging_sign",
+    "faerie_realm:whispering_fence_gate",
+    "faerie_realm:whispering_slab",
+    "faerie_realm:whispering_trapdoor",
+    "faerie_realm:whispering_sign",
+    "faerie_realm:whispering_log",
+    "faerie_realm:stripped_whispering_wood",
+    "faerie_realm:whispering_planks",
+    "faerie_realm:whispering_wall_sign",
+    "faerie_realm:whispering_door"
+  ]
+}

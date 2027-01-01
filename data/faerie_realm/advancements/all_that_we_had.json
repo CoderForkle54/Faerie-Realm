@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "faerie_realm:emeraldtide_stone"
+    },
+    "title": {
+      "translate": "advancements.all_that_we_had.title"
+    },
+    "description": {
+      "translate": "advancements.all_that_we_had.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "all_that_we_had_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "faerie_realm:the_otherside_of_life"
+}

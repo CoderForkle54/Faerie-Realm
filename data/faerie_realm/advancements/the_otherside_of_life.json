@@ -1,0 +1,26 @@
+{
+  "display": {
+    "background": "faerie_realm:textures/screens/emeraldtide_stone.png",
+    "icon": {
+      "item": "faerie_realm:faerie_realm"
+    },
+    "title": {
+      "translate": "advancements.the_otherside_of_life.title"
+    },
+    "description": {
+      "translate": "advancements.the_otherside_of_life.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "the_otherside_of_life_0": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "faerie_realm:faerie_realm"
+      }
+    }
+  }
+}

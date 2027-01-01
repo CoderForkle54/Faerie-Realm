@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "item": "faerie_realm:whispering_log"
+    },
+    "title": {
+      "translate": "advancements.grand_explorer.title"
+    },
+    "description": {
+      "translate": "advancements.grand_explorer.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "grand_explorer_0": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "faerie_realm:whispering_woods"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "grand_explorer_1": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "faerie_realm:eternal_plains"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 12
+  },
+  "parent": "faerie_realm:the_otherside_of_life"
+}

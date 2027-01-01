@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "faerie_realm:emeraldtide_stone"
+  },
+  "result": "faerie_realm:emeraldtide_stone_stairs"
+}

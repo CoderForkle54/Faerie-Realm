@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "wooden_button",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "faerie_realm:whispering_planks"
+    }
+  ],
+  "result": {
+    "item": "faerie_realm:whispering_button",
+    "count": 1
+  }
+}

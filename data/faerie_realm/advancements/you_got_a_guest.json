@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "item": "faerie_realm:whispering_leaves"
+    },
+    "title": {
+      "translate": "advancements.you_got_a_guest.title"
+    },
+    "description": {
+      "translate": "advancements.you_got_a_guest.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "you_got_a_guest_0": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "taken": {
+            "min": 0,
+            "max": 5
+          },
+          "source_entity": {
+            "type": "faerie_realm:undead_celtic_warrior"
+          },
+          "blocked": false
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 6
+  },
+  "parent": "faerie_realm:the_otherside_of_life"
+}

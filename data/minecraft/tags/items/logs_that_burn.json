@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#faerie_realm:whispering_logs",
+      "required": false
+    }
+  ]
+}

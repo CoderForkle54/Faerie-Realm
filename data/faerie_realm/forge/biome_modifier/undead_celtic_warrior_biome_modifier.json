@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "faerie_realm:eternal_plains",
+    "faerie_realm:whispering_woods"
+  ],
+  "spawners": {
+    "type": "faerie_realm:undead_celtic_warrior",
+    "weight": 20,
+    "minCount": 4,
+    "maxCount": 4
+  }
+}

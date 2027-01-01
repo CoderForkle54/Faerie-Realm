@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_door",
+  "category": "redstone",
+  "pattern": [
+    "aa",
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "faerie_realm:whispering_planks"
+    }
+  },
+  "result": {
+    "item": "faerie_realm:whispering_door",
+    "count": 3
+  }
+}
