@@ -1,23 +1,15 @@
 package dev.sword_sparks.faerie_realm;
 
-import net.neoforged.api.distmarker.Dist;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.fml.ModContainer;
-import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.fml.common.Mod;
-import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
-import net.neoforged.neoforge.client.gui.ConfigurationScreen;
-import net.neoforged.neoforge.client.gui.IConfigScreenFactory;
+import net.minecraftforge.api.distmarker.Dist;
+import net.minecraftforge.eventbus.api.SubscribeEvent;
+import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 
-@Mod(value = Faerie_Realm.MOD_ID, dist = Dist.CLIENT)
-@EventBusSubscriber(modid = Faerie_Realm.MOD_ID, value = Dist.CLIENT)
+@Mod.EventBusSubscriber(modid = FaerieRealm.MOD_ID, bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 public class FaerieRealmClient {
-    //public FaerieRealmClient(ModContainer container) {
-      //  container.registerExtensionPoint(IConfigScreenFactory.class, ConfigurationScreen::new);
-    //}
 
     @SubscribeEvent
     static void onClientSetup(FMLClientSetupEvent event) {
-        Faerie_Realm.LOGGER.debug("Faerie Realm client ready");
+        FaerieRealm.LOGGER.debug("Faerie Realm client ready");
     }
 }
